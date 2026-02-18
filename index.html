@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Image Gallery with Search & Centered Buttons</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Image Gallery</h1>
+
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Search images..." />
+    </div>
+
+    <div class="buttons">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="nature">Nature</button>
+      <button data-filter="animals">Animals</button>
+      <button data-filter="people">People</button>
+    </div>
+  </div>
+
+  <div class="gallery" id="gallery">
+    <!-- Nature -->
+    <div class="gallery-item nature" data-keywords="mountain forest river valley sunset trees">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Mountain" />
+    </div>
+    <div class="gallery-item nature" data-keywords="forest trees green sunlight">
+      <img src="https://images.unsplash.com/photo-1468071174046-657d9d351a40?auto=format&fit=crop&w=400&q=80" alt="Forest" />
+    </div>
+    <div class="gallery-item nature" data-keywords="ocean wave sea water splash">
+      <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=400&q=80" alt="Ocean wave" />
+    </div>
+    <div class="gallery-item nature" data-keywords="sunset trees balcony flowers">
+      <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=400&q=80" alt="Sunset trees" />
+    </div>
+    <div class="gallery-item nature" data-keywords="river valley mountain snow">
+      <img src="https://images.unsplash.com/photo-1500534314209-a25a0b7f78c8?auto=format&fit=crop&w=400&q=80" alt="River valley" />
+    </div>
+
+    <!-- Animals -->
+    <div class="gallery-item animals" data-keywords="dog puppy cute playful">
+      <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=400&q=80" alt="Dog" />
+    </div>
+    <div class="gallery-item animals" data-keywords="cat cute feline pet">
+      <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=400&q=80" alt="Cat" />
+    </div>
+    <div class="gallery-item animals" data-keywords="bird colorful flying nature">
+      <img src="https://images.unsplash.com/photo-1501706362039-c6e809a2e49d?auto=format&fit=crop&w=400&q=80" alt="Bird" />
+    </div>
+    <div class="gallery-item animals" data-keywords="elephant wildlife safari">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=400&q=80" alt="Elephant" />
+    </div>
+    <div class="gallery-item animals" data-keywords="lion wildlife predator">
+      <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=400&q=80" alt="Lion" />
+    </div>
+
+    <!-- People -->
+    <div class="gallery-item people" data-keywords="woman smiling happy portrait">
+      <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=400&q=80" alt="Woman smiling" />
+    </div>
+    <div class="gallery-item people" data-keywords="man jacket serious confident">
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80" alt="Man in jacket" />
+    </div>
+    <div class="gallery-item people" data-keywords="woman laughing joyful happy">
+      <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=400&q=80" alt="Woman laughing" />
+    </div>
+    <div class="gallery-item people" data-keywords="girl portrait young face">
+      <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=400&q=80" alt="Girl portrait" />
+    </div>
+    <div class="gallery-item people" data-keywords="smiling person happy face">
+      <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=400&q=80" alt="Smiling person" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
